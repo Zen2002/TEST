@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Sony WH-1000XM5 Headphones">
+  <title>Sony WH-1000XM5 Noise Cancelling Headphones</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="396" rx="130" ry="16" fill="#E2E8F0"/>
+  <!-- Slim arched headband -->
+  <path d="M 206 250 C 206 112, 434 112, 434 250" fill="none" stroke="#18181B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 216 246 C 216 126, 424 126, 424 246" fill="none" stroke="#3F3F46" stroke-width="6" stroke-linecap="round"/>
+  <!-- Left & right slider arms -->
+  <rect x="197" y="230" width="12" height="54" rx="6" fill="#27272A"/>
+  <rect x="431" y="230" width="12" height="54" rx="6" fill="#27272A"/>
+  <!-- Left earcup -->
+  <rect x="176" y="264" width="66" height="114" rx="33" fill="#18181B"/>
+  <rect x="220" y="274" width="24" height="94" rx="12" fill="#27272A"/>
+  <!-- Champagne gold mic ring accent -->
+  <circle cx="204" cy="300" r="5" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <!-- Right earcup -->
+  <rect x="398" y="264" width="66" height="114" rx="33" fill="#18181B"/>
+  <rect x="396" y="274" width="24" height="94" rx="12" fill="#27272A"/>
+  <circle cx="436" cy="300" r="5" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <!-- Subtle matte specular highlights -->
+  <path d="M 192 288 Q 186 320 192 352" fill="none" stroke="#52525B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 448 288 Q 454 320 448 352" fill="none" stroke="#52525B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

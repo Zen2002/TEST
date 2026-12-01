@@ -1,0 +1,39 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js & Build
+/.next/
+/out/
+/build/
+/dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+
+# SQLite Databases & WAL/Journal files
+prisma/*.db
+prisma/*.db-journal
+prisma/*.db-shm
+prisma/*.db-wal
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Testing & Coverage
+/coverage/
+/playwright-report/
+/test-results/
+/blob-report/
+
+# Teamwork metadata & OS files
+.agents/
+.DS_Store
+*.log
+npm-debug.log*

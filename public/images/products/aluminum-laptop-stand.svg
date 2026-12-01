@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Minimalist Aluminum Laptop Stand">
+  <title>Minimalist Aluminum Laptop Stand</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </radialGradient>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="366" rx="188" ry="16" fill="#E2E8F0"/>
+  <!-- Base plate -->
+  <polygon points="186,348 456,348 474,360 168,360" fill="#94A3B8"/>
+  <!-- Angled rear aluminum support neck with cable routing hole -->
+  <polygon points="348,348 424,348 468,180 398,180" fill="url(#silver)"/>
+  <ellipse cx="412" cy="264" rx="14" ry="22" fill="#F8FAFC"/>
+  <!-- Precision-angled top laptop deck -->
+  <polygon points="154,238 470,162 480,176 164,252" fill="#CBD5E1"/>
+  <!-- Front laptop stop lip -->
+  <polygon points="150,224 166,220 170,248 154,252" fill="#94A3B8"/>
+  <!-- Silicone anti-slip strips -->
+  <line x1="196" y1="229" x2="432" y2="172" stroke="#3F3F46" stroke-width="5" stroke-linecap="round"/>
+  <line x1="210" y1="238" x2="446" y2="181" stroke="#52525B" stroke-width="3" stroke-linecap="round"/>
+</svg>

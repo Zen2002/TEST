@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="UGREEN Revodok Pro 9-in-1 USB-C Hub">
+  <title>UGREEN Revodok Pro 9-in-1 USB-C Hub</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </radialGradient>
+    <linearGradient id="alu" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#71717A"/>
+      <stop offset="50%" stop-color="#52525B"/>
+      <stop offset="100%" stop-color="#3F3F46"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="348" cy="316" rx="196" ry="16" fill="#E2E8F0"/>
+  <!-- Braided USB-C pigtail cable -->
+  <path d="M 186 244 C 122 244, 114 172, 162 172" fill="none" stroke="#27272A" stroke-width="10" stroke-linecap="round"/>
+  <!-- USB-C plug head -->
+  <rect x="158" y="160" width="38" height="24" rx="5" fill="#3F3F46"/>
+  <rect x="196" y="166" width="16" height="12" rx="2" fill="#CBD5E1"/>
+  <!-- Space-gray anodized aluminum hub bar -->
+  <rect x="184" y="202" width="336" height="84" rx="14" fill="url(#alu)"/>
+  <rect x="192" y="210" width="320" height="68" rx="9" fill="#52525B" opacity="0.5"/>
+  <!-- Front port recesses -->
+  <!-- HDMI -->
+  <rect x="214" y="236" width="38" height="16" rx="3" fill="#18181B"/>
+  <!-- USB-A x2 -->
+  <rect x="268" y="236" width="34" height="16" rx="2" fill="#18181B"/>
+  <rect x="272" y="239" width="26" height="4" fill="#38BDF8"/>
+  <rect x="314" y="236" width="34" height="16" rx="2" fill="#18181B"/>
+  <rect x="318" y="239" width="26" height="4" fill="#38BDF8"/>
+  <!-- USB-C PD + Data -->
+  <rect x="364" y="239" width="26" height="10" rx="5" fill="#18181B"/>
+  <rect x="402" y="239" width="26" height="10" rx="5" fill="#18181B"/>
+  <!-- SD / TF slots -->
+  <rect x="444" y="234" width="36" height="6" rx="2" fill="#18181B"/>
+  <rect x="444" y="246" width="24" height="5" rx="2" fill="#18181B"/>
+  <!-- Status LED -->
+  <circle cx="496" cy="244" r="3.5" fill="#10B981"/>
+</svg>

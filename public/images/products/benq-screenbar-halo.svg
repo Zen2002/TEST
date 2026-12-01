@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="BenQ ScreenBar Halo Monitor Light">
+  <title>BenQ ScreenBar Halo Monitor Light Bar</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </radialGradient>
+    <linearGradient id="warmGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FEF3C7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <!-- Warm downward light cone -->
+  <polygon points="154,196 486,196 550,350 90,350" fill="url(#warmGlow)"/>
+  <!-- Monitor silhouette hint behind bar -->
+  <rect x="130" y="196" width="380" height="148" rx="10" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Clamp counterweight -->
+  <rect x="284" y="160" width="72" height="32" rx="8" fill="#3F3F46"/>
+  <!-- Sleek dark aluminum light bar -->
+  <rect x="120" y="176" width="400" height="22" rx="11" fill="#18181B"/>
+  <rect x="136" y="192" width="368" height="4" rx="2" fill="#FDE68A"/>
+  <!-- Wireless rotary controller puck -->
+  <ellipse cx="476" cy="368" rx="46" ry="10" fill="#E2E8F0"/>
+  <circle cx="476" cy="330" r="40" fill="#27272A"/>
+  <circle cx="476" cy="330" r="32" fill="#3F3F46"/>
+  <circle cx="476" cy="330" r="22" fill="#18181B"/>
+  <circle cx="476" cy="316" r="3" fill="#F59E0B"/>
+</svg>

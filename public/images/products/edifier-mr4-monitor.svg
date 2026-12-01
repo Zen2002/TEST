@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Edifier MR4 Studio Monitor Speakers">
+  <title>Edifier MR4 Studio Monitor Speakers</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="222" cy="376" rx="86" ry="13" fill="#E2E8F0"/>
+  <ellipse cx="418" cy="376" rx="86" ry="13" fill="#E2E8F0"/>
+  <!-- Left Speaker -->
+  <g>
+    <rect x="148" y="114" width="148" height="252" rx="14" fill="#E2E8F0"/>
+    <rect x="154" y="120" width="136" height="240" rx="10" fill="#FFFFFF"/>
+    <!-- Dome tweeter -->
+    <circle cx="222" cy="172" r="24" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="222" cy="172" r="11" fill="#27272A"/>
+    <!-- 4-inch Woofer -->
+    <circle cx="222" cy="276" r="50" fill="#18181B"/>
+    <circle cx="222" cy="276" r="38" fill="#27272A"/>
+    <circle cx="222" cy="276" r="15" fill="#18181B"/>
+    <circle cx="218" cy="272" r="4" fill="#52525B"/>
+  </g>
+  <!-- Right Active Speaker -->
+  <g>
+    <rect x="344" y="114" width="148" height="252" rx="14" fill="#E2E8F0"/>
+    <rect x="350" y="120" width="136" height="240" rx="10" fill="#FFFFFF"/>
+    <!-- Dome tweeter -->
+    <circle cx="418" cy="172" r="24" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="418" cy="172" r="11" fill="#27272A"/>
+    <!-- 4-inch Woofer -->
+    <circle cx="418" cy="276" r="50" fill="#18181B"/>
+    <circle cx="418" cy="276" r="38" fill="#27272A"/>
+    <circle cx="418" cy="276" r="15" fill="#18181B"/>
+    <circle cx="414" cy="272" r="4" fill="#52525B"/>
+    <!-- Front control dial & indicator -->
+    <circle cx="454" cy="342" r="8" fill="#27272A"/>
+    <circle cx="382" cy="342" r="3" fill="#10B981"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Logitech MX Master 3S Wireless Mouse">
+  <title>Logitech MX Master 3S Wireless Mouse</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="382" rx="116" ry="18" fill="#E2E8F0"/>
+  <!-- Sculpted ergonomic mouse silhouette -->
+  <path d="M 244 210 C 244 128, 396 128, 396 210 L 398 308 C 398 358, 366 376, 322 376 C 272 376, 232 350, 230 302 C 228 276, 212 266, 212 246 C 212 228, 244 226, 244 210 Z" fill="#18181B"/>
+  <!-- Inner matte graphite body -->
+  <path d="M 254 212 C 254 142, 386 142, 386 212 L 388 306 C 388 348, 360 364, 322 364 C 280 364, 244 342, 242 298 Z" fill="#27272A"/>
+  <!-- Left/Right button seam -->
+  <line x1="320" y1="146" x2="320" y2="236" stroke="#18181B" stroke-width="3"/>
+  <!-- Machined steel MagSpeed scroll wheel -->
+  <rect x="311" y="168" width="18" height="44" rx="9" fill="#CBD5E1"/>
+  <line x1="314" y1="180" x2="326" y2="180" stroke="#64748B" stroke-width="2"/>
+  <line x1="314" y1="190" x2="326" y2="190" stroke="#64748B" stroke-width="2"/>
+  <line x1="314" y1="200" x2="326" y2="200" stroke="#64748B" stroke-width="2"/>
+  <!-- Mode shift button -->
+  <rect x="315" y="220" width="10" height="14" rx="4" fill="#52525B"/>
+  <!-- Side thumb wheel -->
+  <rect x="234" y="226" width="12" height="32" rx="6" fill="#94A3B8"/>
+  <!-- Subtle grip contour -->
+  <path d="M 258 290 Q 320 310 380 288" fill="none" stroke="#3F3F46" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

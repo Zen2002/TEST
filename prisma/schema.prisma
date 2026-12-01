@@ -1,0 +1,117 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String     @id @default(cuid())
+  email        String     @unique
+  passwordHash String
+  name         String
+  role         String     @default("CUSTOMER") // "CUSTOMER" | "ADMIN"
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  cartItems    CartItem[]
+  orders       Order[]
+}
+
+model Category {
+  id          String    @id @default(cuid())
+  name        String
+  slug        String    @unique
+  description String?
+  imageUrl    String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  products    Product[]
+}
+
+model Product {
+  id                String      @id @default(cuid())
+  name              String
+  slug              String      @unique
+  description       String
+  specs             String      @default("{}") // JSON string: Record<string, string>
+  price             Int         // Whole THB (e.g., 3890)
+  stock             Int         @default(0)
+  lowStockThreshold Int         @default(5)
+  imageUrl          String
+  featured          Boolean     @default(false)
+  isActive          Boolean     @default(true)
+  categoryId        String
+  category          Category    @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+
+  cartItems         CartItem[]
+  orderItems        OrderItem[]
+
+  @@index([categoryId])
+  @@index([isActive, featured])
+  @@index([price])
+  @@index([stock])
+}
+
+model CartItem {
+  id        String   @id @default(cuid())
+  userId    String
+  productId String
+  quantity  Int
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+  @@index([userId])
+  @@index([productId])
+}
+
+model Order {
+  id              String      @id @default(cuid())
+  orderNumber     String      @unique // e.g., "ORD-20261201-A3F9" or "ORD-SEED-001"
+  userId          String
+  user            User        @relation(fields: [userId], references: [id], onDelete: Restrict)
+  status          String      @default("Pending") // "Pending" | "Paid" | "Processing" | "Shipped" | "Delivered" | "Cancelled"
+  paymentMethod   String      // "PROMPTPAY" | "CREDIT_CARD" | "COD"
+  paymentStatus   String      @default("UNPAID") // "UNPAID" | "PAID" | "FAILED" | "REFUNDED"
+  stockDeducted   Boolean     @default(false)
+  shippingName    String
+  shippingPhone   String
+  shippingAddress String
+  subtotal        Int         // Whole THB
+  shippingFee     Int         @default(0)
+  total           Int         // Whole THB (subtotal + shippingFee)
+  paidAt          DateTime?
+  cancelledAt     DateTime?
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+
+  items           OrderItem[]
+
+  @@index([userId, createdAt])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model OrderItem {
+  id           String   @id @default(cuid())
+  orderId      String
+  order        Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId    String?
+  product      Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+  productName  String   // Immutable snapshot at checkout
+  productImage String   // Immutable snapshot at checkout
+  unitPrice    Int      // Immutable snapshot at checkout (whole THB)
+  quantity     Int
+
+  @@index([orderId])
+  @@index([productId])
+}
