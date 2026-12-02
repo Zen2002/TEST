@@ -65,9 +65,12 @@ export default defineConfig({
       name: "chromium",
       use: {
         ...devices["Desktop Chrome"],
-        launchOptions: detectedChromiumPath
-          ? { executablePath: detectedChromiumPath }
-          : undefined,
+        launchOptions: {
+          args: ["--disable-dev-shm-usage"],
+          ...(detectedChromiumPath
+            ? { executablePath: detectedChromiumPath }
+            : {}),
+        },
       },
     },
   ],
