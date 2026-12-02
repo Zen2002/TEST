@@ -3,6 +3,8 @@
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { useAuth } from "@/context/AuthContext";
+import { useCart } from "@/context/CartContext";
 
 interface RegisterFormProps {
   redirectPath: string | null;
@@ -10,6 +12,8 @@ interface RegisterFormProps {
 
 export function RegisterForm({ redirectPath }: RegisterFormProps) {
   const router = useRouter();
+  const { setUser } = useAuth();
+  const { mergeGuestCart } = useCart();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -54,6 +58,11 @@ export function RegisterForm({ redirectPath }: RegisterFormProps) {
         );
         return;
       }
+
+      if (data?.user) {
+        setUser(data.user);
+      }
+      await mergeGuestCart();
 
       router.push(redirectPath ?? "/");
       router.refresh();

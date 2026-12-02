@@ -4,6 +4,8 @@ import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ShieldCheck, User } from "lucide-react";
+import { useAuth } from "@/context/AuthContext";
+import { useCart } from "@/context/CartContext";
 
 interface LoginFormProps {
   redirectPath: string | null;
@@ -11,6 +13,8 @@ interface LoginFormProps {
 
 export function LoginForm({ redirectPath }: LoginFormProps) {
   const router = useRouter();
+  const { setUser } = useAuth();
+  const { mergeGuestCart } = useCart();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
@@ -46,6 +50,11 @@ export function LoginForm({ redirectPath }: LoginFormProps) {
         );
         return;
       }
+
+      if (data?.user) {
+        setUser(data.user);
+      }
+      await mergeGuestCart();
 
       const target =
         redirectPath ?? (data?.user?.role === "ADMIN" ? "/admin" : "/");

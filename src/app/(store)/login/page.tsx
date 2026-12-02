@@ -20,8 +20,8 @@ export default async function LoginPage({ searchParams }: LoginPageProps) {
     : null;
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-zinc-50 px-4 py-12">
+    <div className="flex min-h-screen items-center justify-center bg-zinc-50 px-4 py-12">
       <LoginForm redirectPath={safeRedirect} />
-    </main>
+    </div>
   );
 }
